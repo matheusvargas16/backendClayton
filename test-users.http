@@ -1,0 +1,11 @@
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+
+{
+ "name": "Mariah Doe",
+ "email": "maria@mariah.com"
+}
+
+###
+GET http://localhost:3000/api/users
